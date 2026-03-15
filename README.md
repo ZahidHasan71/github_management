@@ -1,16 +1,21 @@
-# React + Vite
+# GitHub Collaboration & Branch Management Guide
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Project Overview
+This project demonstrates how to manage a GitHub repository, create and manage branches, and collaborate with other developers effectively.
 
-Currently, two official plugins are available:
+It explains the basic workflow used by teams when working together on a shared codebase using Git and GitHub.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
+- GitHub repository management  
+- Branch creation and branch management  
+- Collaboration with other developers  
+- Pull request workflow  
+- Basic Git commands for team development  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🎯 Project Purpose
+The main goal of this project is to help beginners understand how developers collaborate on the same project using GitHub while maintaining organized code through branches.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
